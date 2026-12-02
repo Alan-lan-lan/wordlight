@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="查一个单词，学会它的读音、意思和用法。Wordlight，你的轻量英语词典。">
+<title>Wordlight · 单词小站</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-icon">w<span>·</span></span>wordlight<span class="brand-cn">单词小站</span></a><span class="header-note">A little word, a little world.</span></header>
+<main>
+<section class="intro"><span class="eyebrow"><span class="spark">✦</span> YOUR EVERYDAY WORD COMPANION</span><h1>每个单词，<span>都读懂。</span></h1><p>知道它的意思，也听见它的声音。</p></section>
+<section class="search-area" aria-label="查找单词"><form id="search-form"><label class="sr-only" for="word-input">输入英文单词</label><span class="search-icon" aria-hidden="true">⌕</span><input id="word-input" type="search" placeholder="输入一个英文单词…" autocomplete="off" spellcheck="false" maxlength="60"><button class="primary" type="submit" id="search-button">查单词 <kbd>↵</kbd></button></form><div class="suggestions"><span>试试这些</span><button data-word="serendipity">serendipity</button><button data-word="wonder">wonder</button><button data-word="hello">hello</button><button data-word="beautiful">beautiful</button></div><p id="status" role="status" aria-live="polite"></p></section>
+<div class="workspace"><section class="result-column"><article id="word-card" class="card" aria-busy="false"></article><section class="card example-card" id="example-card"></section><div class="source-note" id="source-note"></div></section><aside><section class="card notebook"><div class="section-heading"><h2><span class="mini-icon">▤</span> 我的单词本</h2><span id="saved-count">0</span></div><p class="aside-description">把想记住的词，留在这里。</p><div id="saved-list"></div><p class="local-note">仅保存在当前浏览器</p></section><section class="recent"><div class="section-heading"><h2>最近查过</h2><button id="clear-history" class="text-button">清空</button></div><div id="history-list"></div></section><div class="daily-note"><span>✦</span><p>不必一次记住很多。<br>每天认识一个，也是在进步。</p><small>ONE WORD AT A TIME</small></div></aside></div>
+<footer><span><b>wordlight</b> 让英语离你近一点。</span><span>为每一个好奇的你而做 <span class="footer-star">✦</span></span></footer>
+</main><script src="seed.js"></script><script src="app.js"></script>
+</body></html>
